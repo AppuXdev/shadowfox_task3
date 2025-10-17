@@ -24,4 +24,4 @@ This project evaluates the fielding contributions of three players from a select
 # 📊 Dashboard Preview
 Below is a snapshot of the Cricket Fielding Performance Dashboard created in Excel, showcasing key metrics and visual comparisons:
 
-![Cricket Fielding Dashboard](images/task3.png)
+![Cricket Fielding Dashboard](image/task3.png)
