@@ -1,0 +1,1 @@
+This folder contains manually curated fielding performance data for three players from a selected T20 match. The dataset includes metrics such as catches, run outs, saves, missed chances, and direct hits, used to calculate fielding points and assess individual contributions.
